@@ -1,0 +1,5 @@
+# cmake cache
+/build/
+
+# output executable
+/bin/

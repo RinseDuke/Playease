@@ -1,3 +1,0 @@
-/home/cora/code/Playease/build/CMakeFiles/playease.dir
-/home/cora/code/Playease/build/CMakeFiles/edit_cache.dir
-/home/cora/code/Playease/build/CMakeFiles/rebuild_cache.dir
